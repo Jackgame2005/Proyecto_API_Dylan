@@ -1,7 +1,4 @@
-'''
-URLS JSONPLACEHOLDER
-url's usadas para obtener datos desde JSONPLACEHOLDER
-'''
+"""URLs de los recursos disponibles en JSONPlaceholder."""
 
 posts_url = 'https://jsonplaceholder.typicode.com/posts'
 comments_url = 'https://jsonplaceholder.typicode.com/comments'

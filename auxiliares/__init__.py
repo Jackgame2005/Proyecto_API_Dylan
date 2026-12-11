@@ -1,10 +1,4 @@
-'''MÓDULO DE AUXILIARES
-
-Información auxiliar para procesar datos.
-Validaciones.
-Strings genéricos usados en la aplicación.
-'''
-
+"""Utilidades y constantes auxiliares compartidas por la aplicación."""
 
 from auxiliares.urls import(
     posts_url,
@@ -13,4 +7,8 @@ from auxiliares.urls import(
     photos_url,
     todos_url,
     users_url
+)
+
+from auxiliares.menus import(
+    grupos
 )

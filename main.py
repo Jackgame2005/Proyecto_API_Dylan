@@ -1,3 +1,5 @@
-from presentación import obtener_users,crear_user
+"""Punto de entrada de la aplicación JSONPlaceholder."""
 
-crear_user()
+from presentación import menu_principal
+
+menu_principal()

@@ -1,6 +1,9 @@
-'''Módulo de negocio, se procesará toda la info de API JSONPLACEHOLDER'''
+"""Operaciones de negocio para comunicarse con JSONPlaceholder."""
 
 from negocio.negocio_posts import (
     get_posts,
-    post_posts
+    get_post_by_id,
+    post_posts,
+    update_post,
+    delete_post
 )
