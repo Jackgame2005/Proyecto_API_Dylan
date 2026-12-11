@@ -1,5 +1,5 @@
-'''URLS de JSONPLACEHOLDER
-
+'''
+URLS JSONPLACEHOLDER
 url's usadas para obtener datos desde JSONPLACEHOLDER
 '''
 
